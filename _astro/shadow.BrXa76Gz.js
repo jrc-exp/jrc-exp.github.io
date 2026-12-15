@@ -1,0 +1,1 @@
+function e(e,t){let n=[],r=0;return e.forEach((i,a)=>{r+=i,a>=t&&(r-=e[a-t]),a>=t-1&&n.push([a-(t-1)/2,r/t])}),n}var t=e=>{let t=e.reduce((e,t)=>e+t,0)/e.length;return Math.sqrt(e.reduce((e,n)=>e+(n-t)**2,0)/e.length)},n=.01,r=1051,i=e=>3+e*n;export{t as i,i as n,r,e as t};
