@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1536" height="1024" viewBox="0 0 1536 1024" fill="none"><g stroke="#3a1b11" stroke-opacity=".83" stroke-width="1.2">
+  <path d="M764 2v49m0 924v48M205 501h48m504 0h29m454 0h48M224 477v46m1064-38v32"/>
+  <g stroke-dasharray="7 5 4 6 10 5">
+    <path d="M764 50V983M232 501H1275"/>
+    <ellipse cx="758" cy="513.5" rx="505" ry="487"/>
+    <ellipse cx="762" cy="498" rx="201" ry="320"/>
+    <ellipse cx="750" cy="533" rx="483" ry="117" transform="rotate(-2 750 533)"/>
+    <ellipse cx="764" cy="499" rx="86" ry="137" stroke-opacity=".36"/>
+  </g>
+</g></svg>
