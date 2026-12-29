@@ -1,0 +1,1 @@
+import{t as e}from"./knot-bench.BCgp1vWr.js";for(let t of document.querySelectorAll(`[data-knots] .knot`))e(t);
